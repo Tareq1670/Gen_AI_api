@@ -1,0 +1,54 @@
+{
+    "photos": [
+        {
+            "id": 1,
+            "title": "Neon Orbit Station",
+            "imageUrl": "https://picsum.photos/seed/ai1/800/600",
+            "prompt": "a massive futuristic space station orbiting a glowing planet, neon lights, ultra-detailed, cinematic sci-fi, high contrast",
+            "category": "Sci-Fi",
+            "model": "SDXL",
+            "resolution": "1024x1024",
+            "likes": 420,
+            "downloads": 95,
+            "createdAt": "2026-04-26T10:12:00Z",
+            "tags": ["space", "neon", "future", "orbit", "station"]
+        },
+        {
+            "id": 2,
+            "title": "Pixel Samurai Duel",
+            "imageUrl": "https://picsum.photos/seed/ai2/800/600",
+            "prompt": "retro pixel art of two samurai fighting under cherry blossoms, 16-bit style, vibrant colors",
+            "category": "Pixel Art",
+            "model": "Stable Diffusion",
+            "resolution": "512x512",
+            "likes": 310,
+            "downloads": 60,
+            "createdAt": "2026-04-25T08:30:00Z",
+            "tags": ["pixel", "samurai", "retro", "duel", "game"]
+        },
+        {
+            "id": 13,
+            "title": "Cyber Samurai Portrait",
+            "imageUrl": "https://picsum.photos/seed/ai13/800/600",
+            "prompt": "cyberpunk samurai with neon armor and glowing visor, detailed portrait",
+            "category": "Cyberpunk",
+            "model": "DALL·E 3",
+            "resolution": "1024x1024",
+            "likes": 600,
+            "downloads": 150,
+            "createdAt": "2026-04-27T18:25:00Z",
+            "tags": ["samurai", "cyberpunk", "portrait", "neon", "armor"]
+        }
+    ],
+    "category": [
+        { "id": 1, "name": "Sci-Fi", "slug": "sci-fi" },
+        { "id": 2, "name": "Pixel Art", "slug": "pixel-art" },
+        { "id": 3, "name": "Fantasy", "slug": "fantasy" },
+        { "id": 4, "name": "Cyberpunk", "slug": "cyberpunk" },
+        { "id": 5, "name": "Surreal", "slug": "surreal" },
+        { "id": 6, "name": "Vaporwave", "slug": "vaporwave" },
+        { "id": 7, "name": "Realistic", "slug": "realistic" },
+        { "id": 8, "name": "Minimal", "slug": "minimal" },
+        { "id": 9, "name": "Steampunk", "slug": "steampunk" }
+    ]
+}
